@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="amazon.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo ">
+                <div class="logo"></div>
+            </div>
+            <!-- <div class="address">
+            <div class="navaddress border" style="color:#cccccc;">
+                
+                Deliver to
+            </div>
+            <div class="navregion border">
+                <i class="fa-solid fa-location-dot"></i>
+                India
+            </div>
+            </div> -->
+            <div class="address">
+                <div class="box1" style="color:#cccccc;">
+                    <p class="Deliver">Deliver to</p>
+                </div>
+                <div class="box2">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>India</p>
+                </div>
+            </div>
+
+            <div class="navsearch">
+                <select class="downtoggle">
+                    <option>All</option>
+                </select>
+                <input type="text" placeholder="search Amazon" class="input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>              
+            </div>
+            <div class="language">
+                <img class="flag" src="data:image/png;base64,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">
+                <p class="letter">EN</p>
+                <select class="english">
+                    <option>ENGLISH</option>
+                </select>
+            </div>
+            <div class="signin">
+                <p><span>Hello, sign in</span></p>
+                <p class="text2">Account & Lists</p>
+                <!-- <select class="hello">
+                    <option>login</option>
+                </select> -->
+            </div>
+            <div class="signin">
+                <p><span>Returns</span></p>
+                <p class="text2"> & Orders</p>
+            </div>
+            <div class="cart">
+                <div class="secondicon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <p class="words">cart</p>
+
+            </div>
+
+        </div>
+        <!-- this is second panel -->
+        <div class="panel">
+            <div class="all">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="options">
+                <p class="w1">Today,s Deals</p>
+                <p class="w2">Registry</p>
+                <p class="w3">Prime Video</p>
+                <p class="w4">Gift Cards</p>
+                <p class="w5">Customer Service</p>
+                <p class="w6">Sell</p>
+            </div>
+        </div>    
+    </header>
+    <div class="hero-section">
+        <div class="hero-msg">
+            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="">Click here to go to amazon.in</a></p>
+        </div>
+    </div>
+    <!-- shopping -->
+     <div class="shopping-section">
+        <div class="shopbox1 shop">
+            <h3>Get your game now</h3>
+            <div class="image" style="background-image:url('get\ your\ game.jpg');"></div>
+            <a href="#">Shop gaming</a>
+        </div>
+        <div class="shopbox2 shop" >
+            <h3>Fashion trends you like</h3>
+            <div class="image" style="background-image:url('box8_image.jpg');"></div>
+            <a href="#">Explore more</a>
+        </div>
+        <div class="shopbox3 shop">
+            <h3>Elevate your Electronics</h3>
+            <div class="image" style="background-image:url('box4_image.jpg');"></div>
+            <a href="#">Explore more</a>
+        </div>
+        <div class="shopbox4 shop">
+            <h3>Your home essentials</h3>
+            <div class="image" style="background-image:url('box2_image.jpg');"></div>
+            <a href="#">Discover more in homes</a>
+        </div>
+         
+     </div>
+     <!-- shopping 2 -->
+      <div class="shopping-section2">
+        <div class="shopbox5 shop">
+            <h3>Kitchen & Dining</h3>
+            <div class="image" style="background-image:url('k.webp');"></div>
+            <a href="#">see more</a>
+        </div>
+        <div class="shopbox6 shop" >
+            <h3>Clothes trends you like</h3>
+            <div class="image" style="background-image:url('shirt.webp');"></div>
+            <a href="#">Explore more</a>
+        </div>
+        <div class="shopbox7 shop">
+            <h3>Dolls & More</h3>
+            <div class="image" style="background-image:url('labubu.webp');"></div>
+            <a href="#">Explore more</a>
+        </div>
+        <div class="shopbox8 shop">
+            <h3>Deals for every grade</h3>
+            <div class="image" style="background-image:url('last.jpg');"></div>
+            <a href="#">Explore more</a>
+        </div>
+         
+     </div>
+
+    <footer>
+        <div class="backtotop">
+            <p>Back to top</p>
+        </div>
+        <div class="footer2">
+            <div class="get">
+                <h4>Get to Know Us</h4>
+                <ul>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">About Amazon</a>
+                    <a href="#">Investor Relations</a>
+                    <a href="#">Amazon Devices</a>
+                    <a href="#">Amazon Science</a>
+                </ul>
+            </div>
+            <div class="make">
+                <h4>Make Money with Us</h4>
+                <ul>
+                    <a href="#">Sell products on Amazon</a>
+                    <a href="#">Sell on Amazon Business</a>
+                    <a href="#">Sell apps on Amazon</a>
+                    <a href="#">Become an Affiliate</a>
+                    <a href="#">Advertise Your Products</a>
+                    <a href="#">Self-Publish with Us</a>
+                    <a href="#">Host an Amazon Hub</a>
+                    <a href="#">›See More Make Money with Us</a>
+                                
+                </ul>
+            </div>
+            <div class="payment">
+                <h4>Amazon Payment Products</h4>
+                <ul>
+                    <a href="#">Amazon Business Card</a>
+                    <a href="#">Shop with Points</a>
+                    <a href="#">Reload Your Balance</a>
+                    <a href="#">Amazon Currency Converter</a>
+            
+                </ul>
+            </div>
+            <div class="let">
+                <h4>Let Us Help You</h4>
+                <ul>
+                    <a href="#">Amazon and COVID-19</a>
+                    <a href="#">Your Account</a>
+                    <a href="#">Your Orders</a>
+                    <a href="#">Shipping Rates & Policies</a>
+                    <a href="#">Returns & Replacements</a>
+                    <a href="#">Manage Your Content and Devices</a>
+                    <a href="#">help</a>
+                </ul>
+
+            </div>
+
+        </div>
+        <div class="footer3">
+            <div class="seclogo"></div>
+            <div class="language2">
+                <p style="color: #dddd;"> <i class="fa-solid fa-globe"></i> English <i class="fa-solid fa-angles-down"></i></p>
+
+            </div>
+            <div class="dollar">
+                <p style="color: #dddd;"> $ USD - U.S.Dollar</p>
+            </div>
+            <div class="nation">
+                <p style="color: #dddd;"><img class="flag" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATYAAACjCAMAAAA3vsLfAAAAsVBMVEX///+zGUIKMWGxCjzFZ3rAVGzLeImxBTqyEj+6P1rRi5i6OFcAKl2wADfYnajSj5zMfYxgaocAJlsAIlkAHVcAM2MABU+7Fz8AGVUAIVkAAE4ADlEAFVMAKV3t7/IACVC6wMvY2+GRm60AAEWHkqYAElNpd5FLXn86UHUtRm5ndZCao7Pi5el/i6DP09rGy9QjQGunr72+xM4pRG1CV3o1TXN2g5qwtsMaOme4ADPCN1Ux/u2PAAAJUUlEQVR4nO1dZ3PjOBLtw+VbXBAIaZiDTEUmSVba+/8/7BggGwA9NdreulKBg/dhbLXwXNWvQPCh0eQAeR3m3/5gKsDKhoGVDQVJNvpFZvTL4FcaINiTkM07OuMU1+tx5s7RG4uBYU9BNjqDZJQjT1M+CiYwG6mBYpsvGw8XN9gkoTxlaBi+AbyFoSySEyYbuC1CRQ8k23jZDnWZAcRlfGSfee/LsgQoy3j/mTk7toMAsrI+fIqBZRsvG3Ea6JCH0tRg57iLxWcmBcO8H9goKxmSbb5sZHFq09m7shiE+l2OvrqQufs2li6UGJI9BdliiEG7RdJzl/hZTdw7tgNjXTYU23zZ6Ab2bzcI1Bxv5f1e3lQ1gnZJ38NGUQPJnv/6T1MhZIuuB0bC9Xb4JJZ7lq8oXeVMCW6vIWGHa9R/uN9/D9v5l7F4XKTRxz+tn2jEL+zjn/a7ho9GsqpieDZZgLkgY4SwZnqMrSEcDXSbxh0Fn2ZPSzYerOHkc3Xx4v4J1oHq+R3e3it97uDY05KNFSKe3T+D91oEC8nPzh5/QdpqPc2emmyEDzY1V7aYSW9T47M8YSjvTW7jRRj21GQjXjeNUl8N+mkbnGmVj7eO/4ZlT0w2nkLr+bV6RgJtUKtnRPt2ywn7SAk+zZ6abC6s/UO8VtSI1vHBX4N62+RNmiS3huPYU5GNboaf2wsj1BXr/G43fDdzKWG7yzBCmHw6a01FKAb+ZvZUZLuXsrUacmPLJZM+DgjLuzSGYtlTkI1SngOLlOI/pTTJsoRqwYhBztVTAiTbeNl2+9kmg2Izk2qKdNMGATazmbRvp22sgKwd+P4pBpZtvGwfNlVKnByyIZZJhdwPkysVcvHsb380FeIidXubqlpX4vc2NVdMWNSb3Pis3BaRbPPrbSTo8tH34Ksu8ZUaa3flrUKaMcOxJyAbhziHWrVW7Aq3G1xVNdwa8hI064pjmy8by08BP8QiObFE8foaBNeaK0ESv/PgJKqP4paIZJsvG9m1U4U6w+2RPqbIof3JHsXaq7CwTvuTCx97FkcFKPYUZJMRxJfxsfslDkYDneMXLQxPsyclG3P4HYrAUQ9CnaCAO3fkhYo6zqIsF45DMeyJyRYti+UJ4mVxlPzs+7FYxnBqv/q0GHR/LFq/VhRHya09zZ6abOQubKpcEIqETZVrtsQTJlc5Hn2aPTXZiN/JkXnKFRV5nRyFWn10h/NjF8eemmxO5+4zbQUPusRzff3/2Jyh2BM4XpawKuNLCtoFdYf0Epeq5WdLuF5hqS70T7O7P/BvYyHJJpajXbOiSbVU/eyySujqtFMGeqeL511OHo5NJlAB6VUQ53HzztezRwH3UbztvuPzQYVCKNUNogzLnoZsdPNVG+nt9lUb6WbsZzFs82Xj7uII58BV2khd9y2O31xXaSN1gzMcF67ahIpjGy/boalrgLLOlDbSrAvWdaa0kWZ12QUbuQkVyTZeNips6lE2YY6wqTN5ErmDyc3u0iTCso2XrU2hLzRqDiPsBriaw+gLjXo3JYo9AdmSrqxdaG2k227AVmsj7SZMrB+7o9jmy9bmWPmNVt3xjvHlEmstuUHc+JWmBpJtvmxRteUkyUUbqTD5rOCU8kd7lQhu84R420rtVsCxzZeNRN0EECnyVPwit5GyR+tL/3nIO7qKLlwUewqyKVeScuA5gO5hXJ91T6dxE+rT7EnJ5gT+DNK3QD0IDd5SmPmB4mdXSfdQVbKiGHaP//5iKr7fhCr7WVF8lM/if9CE+gN2j/m3v5mK0WxzBzmOahvpcRBInkQR6eXI5hGGPcj26mojGl90U36/jVTbmA9NqOpC9jx7arLdoN1M6tuAdicJWj2jvUzjWH8k92n21GQLIV9sNTVahbaLXHskg59q121OHMeeimxUuNXthhPKhIk4DEs7XTNK+OYxQhQf162pCMTj8L+ZPRXZSCaWbKm3lOWPZo/PGHEzMhqIYE9BNkq9CjjVe0tXdb3SY5RD5elBFNt42Q7ny6GGfLfdSDluz5d3gPfLdisFN9tdDvXhcpaNGZJtvGw0FY60kvzsNh5isVTuiK5iYCqXKZFs42Ujq96mZnelN2bR29TjQumNGUzuXilJItnzX/9qKj7KlP1LArRd4/CSADXmdC8JOOllShQ7+o+xeMgWQlxAM2ojbZpRG2kDRax7MBzb/ApIVNVeeI5Fjh9tpEvfX2ptpCw+h16tlylRbPNlI+ewS214LIruhQBbjxBP3AkfFvbSKRCexYDt72FPQDYZq/h9HHyPR60vxCmKcRPq0+xJyRYxZw7LkClrEmPhEuYOky9Nyphflj5jFMOemGy0yq83KK/VUm4jXVbXEm7XvJKen5rlVdVatSqX9u1Psycn20XYVMm6djfFHrJ1JVE6BNMIw56YbIT6nU0t52qv97xsgzfFugqTqxrf59kTk42w9tKDWm8j7V5KUWlnAazj67Gn2ROTLcxgVoM2MyjUM8hUk8tyWC4hV9V4mj0Z2R7P/GSMLQq9jbRYMOdxHPU4R242rrtpOI49FdkcMW/u3R7JGTpGP9pI+8XKvYtZ9li56IcyGPYkZKPnL9pIvdtt/LLYRH+XHZZN/2wsHk2o3C/gEnKl9MN510bKlfc8MR5eoPC52oSKY89Nf+j7cDqlMWRpI7/7ad+kaWvL0kZuIy2aNIM4PZ0kP4tlG1+mfNjUVPZbXNjUqzyzvLSPKQ8/YtnGy9ba1K6NtFLXJ2d4OkjdrSe9MVNfcIpkmy8bSTojr9Uz6HuX+Lu6/jtdd0ypV3dRbPNlozsoeKa1kbY5bja6GkGc8QJ26mzDsc2XjeUzl/jHi5r4jTBGb2ril6NP3Jm6N0CyzZdtaCPVa44O+U6QaqUzHHsCsr0CVrafTjb6Qvz6arOPBsxeiD8Zi/9fjcDCwsLCwsLCwsLCwsLC4gd49abYTMCrSzBmAl5d8DMTVjYUrGwoWNlQsLKhYGVDwcqGgpUNBSsbCnaXgAK8unnYTLy6kmBhYWFhYWFhYWFhYWHxE+MvFgjAq18gZyZsmRIFKxsKVjYUrGwoWNlQsLKhYGVDwcqGgpUNBXj1f0ZjJuDvFgi8upJgYWFhYWFhYWFhYWFh8RPjHxYI2ONlFGyZEgUrGwpWNhSsbChY2VCwsqFgZUPByoaClQ0Fe7yMAvxigcD/AJUshMcTdABdAAAAAElFTkSuQmCC"> United States</p>
+            </div>
+        </div>
+        <div class="lastfooter">
+            <div class="lastfirst">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Consumer Health Data Privacy Disclosure</a>
+                <a href="#">Your Ads Privacy Choices <i class="fas fa-check-circle"></i><i class="fas fa-times-circle"></i></a>
+                
+            </div>
+            <div class="lastsecond">
+                <p style="color: white;">© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>

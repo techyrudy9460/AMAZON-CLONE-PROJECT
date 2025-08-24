@@ -1,0 +1,561 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color:#0f1111 ;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+    border: 2px solid transparent;
+
+
+}
+.logo{
+    background-image: url("amazon_logo.png");
+    height: 50px;
+    width: 100%;
+    background-size: cover;
+}
+.nav-logo:hover{
+    border:2px solid white;
+
+}
+
+.address:hover{
+    border: 2px solid white;
+}
+.box2{
+    display: flex;
+    font-size: larger;
+
+}
+.box1{
+    font-size:small;
+    margin-left:22px ;
+
+
+}
+/* this is for search bar */
+.navsearch{
+    display: flex;
+    background-color: blueviolet;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+}
+.navsearch:hover{
+    border: 2px solid orange;
+}
+.downtoggle{
+    background-color: #E6E6E6;
+    width: 52px;
+    font-size: 14px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border:none;
+}
+.input{
+    width: 100%;
+    border: none;
+    font-size:1rem;
+}
+.search-icon{
+    width: 45px;
+    background-color: #fcab41;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    color: black;
+}
+/* language */
+.language{
+    background-color:#0f1111 ;
+    height: 55px;
+    width: 61px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.language:hover{
+    border: 2px solid white;
+}
+.flag{
+    height: 16.2px;
+    width: 21px;
+}
+.english{
+    width: 8px;
+    height: 4px;
+    border: none;
+    background-color: #0f1111;
+    color: #E6E6E6;
+
+}
+/* boxsign in */
+.letter{
+    font-size: small;
+}
+.signin{
+    height: 40px;
+    width:113px;
+   
+}
+span{
+    font-size: 12px;
+}
+.text2{
+    font-size: 15px;
+    font-weight: 400;
+}
+.signin:hover{
+    border: 2px solid white;
+}
+/* cart*/
+.cart{
+    display: flex;
+    width: 84px;
+    height: 40px;
+}
+.secondicon{
+    font-size: 30px;
+}
+.words{
+    font-size: 14px;
+    font-weight: 600;
+    padding-top:14PX ;
+    
+}
+.cart:hover{
+    border: 2px solid white;
+}
+/* second panel */
+.panel{
+    height: 39px;
+    width: 100%;
+    background-color:#232f3e ;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.options{
+    width: 90%;
+    font-size: 15px;
+    margin-right:40px;
+    font-weight:500;
+    
+}
+.options p {
+    display: inline;
+    margin-left: 10px;
+}
+.w1:hover{
+     border: 2px solid white;
+}
+.w2:hover{
+     border: 2px solid white;
+}
+.w3:hover{
+     border: 2px solid white;
+}
+.w4:hover{
+     border: 2px solid white;
+}
+.w5:hover{
+     border: 2px solid white;
+}
+.w6:hover{
+     border: 2px solid white;
+} 
+
+.all:hover{
+    border: 2px solid white;
+}
+/* .all{
+    width: 59px;
+    height: 39px;
+    padding-top: 10px;
+}
+.w1{
+    width:95px;
+    height:30px;
+} */
+ /* herosection */
+ .hero-section{
+    background-image: url("hero2.jpg");
+    height:300px;
+   
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    
+ }.hero-msg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f6f6;
+    height: 40px;
+    width: 97%;
+    color: #0f1111;
+    font-size: 14px;
+    font-weight:500;
+    margin-top: 250px;
+ }
+ .hero-msg a {
+    color: #2162a1;
+    text-decoration: none;
+ }
+ /* shopping */
+ .shopping-section{
+    display:flex;
+    justify-content: space-evenly;
+    /* background: linear-gradient(to bottom, #DFF6E3 0%, #DFF6E3 10%, white 100%);  */
+    background: linear-gradient(to bottom, #ff6a00 0%, #ff6a00 0%, #ffffff 100%);
+
+    
+ }
+ .shop{
+    /* border: 2px solid black; */
+    height: 400px;
+    width:23% ;
+    background-color: white;
+ }
+/* .shopbox1 a{
+    text-decoration: none;
+    position: relative;
+    top: 320px;
+}
+.shopbox1 h3{
+    position: relative;
+    top: 29px;
+}
+
+.shopbox1 {
+    background-image: url("get\ your\ game.jpg");
+    background-size: contain;
+    background-repeat: no-repeat; 
+    background-position: center;
+    box-sizing: border-box;
+    padding-left: 20px;
+    
+} */
+ .shopbox1{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.image{
+    height:300px;
+    width: 300px;
+    background-size: cover;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+.shopbox1 h3{
+    position: relative;
+    right: 65px;  
+} 
+.shopbox1 a{
+    position: relative;
+    right: 103px; 
+    text-decoration: none;
+
+}
+.shopbox2{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox2 h3{
+    position: relative;
+    right: 46px;  
+} 
+.shopbox2 a{
+    position: relative;
+    right:100px ; 
+    text-decoration: none;
+
+}  
+.shopbox3{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox3 h3{
+    position: relative;
+    right: 46px;  
+} 
+.shopbox3 a{
+    position: relative;
+    right:100px ; 
+    text-decoration: none;
+
+}  
+.shopbox4{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox4 h3{
+    position: relative;
+    right: 56px;  
+} 
+.shopbox4 a{
+    position: relative;
+    right:60px ; 
+    text-decoration: none;
+
+}  
+ /* shopping2 */
+ .shopping-section2{
+    display:flex;
+    justify-content: space-evenly;
+ }
+ .shopbox5{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox5 h3{
+    position: relative;
+    right:66px;  
+} 
+.shopbox5 a{
+    position: relative;
+    right:109px ; 
+    text-decoration: none;
+
+}  
+.shopbox6{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox6 h3{
+    position: relative;
+    right: 46px;  
+} 
+.shopbox6 a{
+    position: relative;
+    right:103px ; 
+    text-decoration: none;
+
+}  
+.shopbox7{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox7 h3{
+    position: relative;
+    right: 88px;  
+} 
+.shopbox7 a{
+    position: relative;
+    right:103px ; 
+    text-decoration: none;
+
+}  
+.shopbox8{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+ }
+.shopbox8 h3{
+    position: relative;
+    right: 56px;  
+} 
+.shopbox8 a{
+    position: relative;
+    right:103px ; 
+    text-decoration: none;
+
+}  
+/* footer */
+footer{
+    margin-top: 15px;
+}
+.backtotop{
+    height: 49px;
+    width: 100%;
+    background-color: #37475a;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer2{
+    height: 400px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: first baseline;
+
+}
+.get{
+    color: white;
+    text-align:start;
+    margin-top: 50px;
+}
+.get h4{
+    text-align:end;
+    position: relative;
+    right: 10px;
+}
+.get a{
+    margin-top: 10px;
+    color:#dddd;
+}
+.get:hover a{
+    text-decoration: underline;
+}
+.make{
+    color: white;
+}
+.make h4{
+    position: relative;
+    left:39px;
+}
+.make a{
+    margin-top: 10px;
+    color: #dddd;
+}
+.make:hover a{
+    text-decoration: underline;
+}
+.payment{
+     color: white;
+}
+.payment a{
+    margin-top: 10px;
+     color: #dddd;
+}
+.payment h4{
+    position: relative;
+    left: 40px;
+}
+.payment:hover a{
+    text-decoration: underline;
+}
+.let{
+     color: white;
+}
+.let a{
+    margin-top: 10px;
+    color: #dddd;
+}
+.let h4{
+    position: relative;
+    left: 40px;
+}
+ul a{
+    display: block;
+    text-decoration: none;
+    color:white;
+    
+}
+ul:hover a{
+    text-decoration: underline;
+}
+.footer3{
+    height: 70px;
+    background-color: #232f3e;
+    border-top: 0.5px solid grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.seclogo{
+    height: 41px;
+    width: 96px;
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    margin-right: 60px;
+}
+.language2{
+    height: 34px;
+    width: 133px;
+    border: 1px solid #dddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    margin-left: 20px;
+}
+.dollar{
+    height:34px;
+    width: 153px;
+    border: 1px solid #dddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.nation{
+    height:34px;
+    width: 153px;
+    border: 1px solid #dddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+}
+.lastfooter{
+    height: 80px;
+    background-color: #131a22;
+    display:block;
+
+}
+.lastfirst{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+.lastfirst a{
+    color: white;
+    text-decoration: none;
+    font-size:small;
+    margin-left: 30px;   
+}
+.lastfirst:hover a{
+    text-decoration: underline;
+}
+.lastsecond{
+    display: flex;
+    justify-content: center;
+    font-size:small;
+    padding-top:5px;   
+
+}
+  
+    
+
+
+
+
